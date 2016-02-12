@@ -1,0 +1,27 @@
+Section Header
+==============
+
+-  A bulleted list
+
+1) Enumerated List
+
+`class url <http://github.com/rcos/CSCI2961-01/>`_
+
+`restructured text url <http://sphinx-doc.org/rest.html>`_
+
+=====  =====  =======
+A      B      A **or** B
+=====  =====  =======
+False  False  False
+True   False  True
+False  True   True
+True   True   **True**
+=====  =====  =======
+
+.. This is a comment
+This is a normal text paragraph. The next paragraph is a code sample::
+   def sq(x):
+      return (x*x)
+
+
+This is a normal text paragraph again.
